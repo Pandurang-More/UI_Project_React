@@ -38,10 +38,3 @@ Edit the `users` array in [`src/App.jsx`](src/App.jsx). Each entry provides an i
 
 The card layout and overlay are implemented in `src/components/Section1/`.
 
-## Deploying
-
-Build the site with `npm run build` and deploy the generated `dist/` directory to a static hosting provider.
-
-For **GitHub Pages** deployments from a repository (for example, `https://username.github.io/repository/`), configure Vite's `base` option to `'/repository/'` before building. For a user/organization site or custom domain served from the root, use `'/'`. See the [Vite GitHub Pages deployment guide](https://vite.dev/guide/static-deploy.html#github-pages) for setup instructions.
-
-The card photos are loaded from Unsplash URLs, so visitors need an internet connection to see them.
